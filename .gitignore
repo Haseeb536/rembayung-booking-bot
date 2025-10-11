@@ -1,0 +1,37 @@
+# Local secrets — copy config.example.py to config.py and fill in your details
+Rembayung_bot/config.py
+
+# Runtime / capture artifacts (may contain tokens, cookies, or personal data)
+Rembayung_bot/umai_cookies.json
+Rembayung_bot/captured_headers.json
+Rembayung_bot/slots_raw.json
+Rembayung_bot/_probe_slots_out.json
+Rembayung_bot/_probe_slots_summary.json
+Rembayung_bot/debug_results.json
+Rembayung_bot/test3_output.json
+Rembayung_bot/requests.txt
+Rembayung_bot/network.txt
+Rembayung_bot/message.txt
+Rembayung_bot/message 2.txt
+
+# Internal research notes with example tokens / test credentials
+Rembayung_bot/UMAI_API_FINDINGS.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
